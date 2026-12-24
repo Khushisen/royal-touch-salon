@@ -6,9 +6,6 @@ from .models import Booking
 from django.conf import settings
 import datetime
 
-
-  
-
 def index(request):
     return render(request,'index.html')
 
